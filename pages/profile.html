@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>My Profile | PACE AUTO</title>
+
+    <link rel="stylesheet" href="../assets/css/profile.css" />
+  </head>
+
+  <body id="top">
+    <!-- HEADER TOP -->
+
+    <div class="header-top">
+      <div class="container">
+        <div class="header-info">
+          <p>supportpaceauto@domain.com</p>
+          <p>HO CHI MINH CITY, VIETNAM</p>
+        </div>
+
+        <a href="./signin.html" class="login" id="account-link">LOGIN</a>
+      </div>
+    </div>
+
+    <!-- HEADER -->
+
+    <header id="header">
+      <div class="header-main">
+        <div class="container">
+          <!-- LOGO -->
+
+          <a href="./index.html" class="logo">
+            <img src="../assets/images/Phat (1).png" alt="PACE AUTO Logo" />
+            <span class="logo-text">P<span>Λ</span>CE AUTO</span>
+          </a>
+
+          <!-- NAVIGATION -->
+
+          <nav class="nav-bar">
+            <a href="./index.html" class="nav-link">HOME</a>
+            <a href="./news.html" class="nav-link">NEWS</a>
+            <a href="./collection.html" class="nav-link">COLLECTION</a>
+            <a href="./brands.html" class="nav-link">BRANDS</a>
+            <a href="./shop.html" class="nav-link">SHOP</a>
+            <a href="./about.html" class="nav-link">ABOUT</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+
+    <main id="main">
+      <div class="container">
+        <div class="profile-heading">
+          <div class="heading-line"></div>
+          <h1>MY ACCOUNT</h1>
+          <div class="heading-line"></div>
+        </div>
+
+        <div class="profile-layout">
+          <!-- SIDEBAR -->
+
+          <section class="profile-sidebar">
+            <div class="avatar-section">
+              <div class="avatar-frame" id="avatar-frame">
+                <img
+                  src="../assets/images/default-avatar.png"
+                  id="avatar-image"
+                  alt="Profile Avatar"
+                />
+              </div>
+
+              <label for="avatar-upload" class="upload-button">
+                <span>CHANGE PHOTO</span>
+                <input type="file" id="avatar-upload" accept="image/*" hidden />
+              </label>
+            </div>
+
+            <div class="account-identity">
+              <span class="identity-label">ACCOUNT HOLDER</span>
+              <h2 id="profile-display-name">YOUR NAME</h2>
+              <p id="profile-display-email">your@email.com</p>
+            </div>
+
+            <div class="sidebar-divider"></div>
+
+            <div class="account-status">
+              <div class="status-indicator"></div>
+
+              <div>
+                <span class="status-label">ACCOUNT STATUS</span>
+                <p>ACTIVE MEMBER</p>
+              </div>
+
+              <span class="status-tag">ACTIVE</span>
+            </div>
+          </section>
+
+          <!-- PROFILE DETAILS -->
+
+          <section class="profile-details">
+            <div class="details-heading">
+              <h2>Personal Information</h2>
+            </div>
+
+            <div class="profile-content">
+              <!-- FULL NAME -->
+
+              <div class="profile-item">
+                <div class="profile-item-info">
+                  <p class="profile-label">FULL NAME</p>
+                  <p class="profile-value" id="username-value"></p>
+
+                  <input
+                    class="profile-input"
+                    id="username-input"
+                    type="text"
+                  />
+                </div>
+
+                <div class="profile-actions">
+                  <button class="edit-button" data-field="username">
+                    EDIT
+                  </button>
+
+                  <button class="save-button" data-field="username">
+                    SAVE
+                  </button>
+
+                  <button class="cancel-button" data-field="username">
+                    CANCEL
+                  </button>
+                </div>
+              </div>
+
+              <!-- EMAIL -->
+
+              <div class="profile-item">
+                <div class="profile-item-info">
+                  <p class="profile-label">EMAIL ADDRESS</p>
+                  <p class="profile-value" id="email-value"></p>
+
+                  <input class="profile-input" id="email-input" type="email" />
+                </div>
+
+                <div class="profile-actions">
+                  <button class="edit-button" data-field="email">EDIT</button>
+
+                  <button class="save-button" data-field="email">SAVE</button>
+
+                  <button class="cancel-button" data-field="email">
+                    CANCEL
+                  </button>
+                </div>
+              </div>
+
+              <!-- PASSWORD -->
+
+              <div class="profile-item password-item">
+                <div class="profile-item-info">
+                  <p class="profile-label">PASSWORD</p>
+                  <p class="profile-value" id="password-value">••••••••</p>
+
+                  <div class="password-fields" id="password-fields">
+                    <input
+                      class="profile-input"
+                      id="now-password-input"
+                      type="password"
+                      placeholder="Now Password"
+                      autocomplete="current-password"
+                    />
+
+                    <input
+                      class="profile-input"
+                      id="new-password-input"
+                      type="password"
+                      placeholder="New Password"
+                      autocomplete="new-password"
+                    />
+                  </div>
+                </div>
+
+                <div class="profile-actions">
+                  <button class="edit-button" data-field="password">
+                    EDIT
+                  </button>
+
+                  <button class="save-button" data-field="password">
+                    SAVE
+                  </button>
+
+                  <button class="cancel-button" data-field="password">
+                    CANCEL
+                  </button>
+                </div>
+              </div>
+
+              <p id="profile-message" aria-live="polite"></p>
+            </div>
+
+            <div class="details-footer">
+              <button id="logout-button">LOG OUT</button>
+            </div>
+          </section>
+        </div>
+
+        <!-- MY GARAGE -->
+
+        <section class="garage-section">
+          <div class="garage-heading">
+            <div class="heading-line"></div>
+            <h2>MY GARAGE</h2>
+            <div class="heading-line"></div>
+          </div>
+
+          <!-- GARAGE TABS -->
+
+          <div class="garage-tabs">
+            <button
+              class="garage-tab active"
+              data-tab="favourite"
+              type="button"
+            >
+              <span>♥</span>
+              FAVOURITE
+            </button>
+
+            <button class="garage-tab" data-tab="cart" type="button">
+              <span>▣</span>
+              CART
+            </button>
+          </div>
+
+          <!-- FAVOURITE -->
+
+          <div class="garage-content">
+            <div class="garage-panel active" id="favourite-panel">
+              <div class="garage-grid" id="favourite-list"></div>
+
+              <p class="garage-empty" id="favourite-empty">
+                NO FAVOURITE CARS YET
+              </p>
+            </div>
+
+            <!-- CART -->
+
+            <div class="garage-panel" id="cart-panel">
+              <div class="garage-grid" id="cart-list"></div>
+
+              <p class="garage-empty" id="cart-empty">YOUR CART IS EMPTY</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer id="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <h2>P<span>Λ</span>CE AUTO</h2>
+          </div>
+
+          <div class="footer-column">
+            <h3>ABOUT US</h3>
+
+            <a href="./about.html">ABOUT US</a>
+            <p>supportpaceauto@domain.com</p>
+            <p>+84 36 3636 3636</p>
+            <p>HO CHI MINH CITY, VIETNAM</p>
+            <p>ESTABLISHED 2026</p>
+          </div>
+
+          <div class="footer-column">
+            <h3>EXPLORE</h3>
+
+            <a href="./index.html">HOME</a>
+            <a href="./brands.html">BRANDS</a>
+            <a href="./collection.html">COLLECTION</a>
+            <a href="./news.html">LATEST NEWS</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>FOLLOW US</h3>
+
+            <a href="#">YOUTUBE</a>
+            <a href="#">INSTAGRAM</a>
+            <a href="#">FACEBOOK</a>
+            <a href="#">X / TWITTER</a>
+            <a href="#">LINKEDIN</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 PACE AUTO</p>
+          <p>AUTOMOTIVE EXCELLENCE</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="../assets/js/profile.js"></script>
+    <script type="module" src="../assets/js/account.js"></script>
+  </body>
+</html>

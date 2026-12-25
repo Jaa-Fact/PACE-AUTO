@@ -1,0 +1,965 @@
+{
+  "productList": [
+    {
+      "id": 1,
+      "name": "Premium Microfiber Cleaning Cloth",
+      "brand": "PACE AUTO",
+      "category": "car-care",
+      "price": 250000,
+      "oldPrice": 320000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-001.png",
+      "images": [
+        "../assets/images/shop/product-001.png",
+        "../assets/images/shop/product-001-2.png",
+        "../assets/images/shop/product-001-3.png"
+      ],
+      "shortDescription": "Premium microfiber cloth designed for automotive care.",
+      "description": "This premium microfiber cloth is designed for cleaning and maintaining automotive surfaces. Its soft fibers help minimize scratches when used correctly, while providing excellent absorbency. Suitable for both interior and exterior detailing.",
+      "specifications": {
+        "material": "Microfiber",
+        "size": "40 x 40 cm",
+        "weight": "300 GSM",
+        "color": "Gray",
+        "origin": "South Korea"
+      },
+      "features": [
+        "Soft and smooth fabric",
+        "Excellent absorbency",
+        "Helps reduce lint residue",
+        "Washable and reusable"
+      ],
+      "stock": 50,
+      "sold": 125,
+      "rating": 4.8,
+      "reviewCount": 32,
+      "warranty": "No warranty",
+      "discount": 22,
+      "featured": true,
+      "isNew": false,
+      "tags": ["microfiber", "cleaning", "car-care", "detailing"],
+      "relatedProducts": [2, 3, 5]
+    },
+    {
+      "id": 2,
+      "name": "Ceramic Car Coating Spray",
+      "brand": "PACE AUTO",
+      "category": "car-care",
+      "price": 590000,
+      "oldPrice": 690000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-002.png",
+      "images": [
+        "../assets/images/shop/product-002.png",
+        "../assets/images/shop/product-002-2.png",
+        "../assets/images/shop/product-002-3.png"
+      ],
+      "shortDescription": "Protective coating spray that enhances paint gloss.",
+      "description": "Ceramic Car Coating Spray is an exterior care product designed to enhance paint gloss and create a water-repellent effect. Its spray application makes it convenient to use during regular vehicle maintenance.",
+      "specifications": {
+        "volume": "500ml",
+        "type": "Ceramic Spray",
+        "application": "Exterior Paint",
+        "origin": "Germany",
+        "color": "Transparent"
+      },
+      "features": [
+        "Enhances paint surface gloss",
+        "Creates a hydrophobic effect",
+        "Helps reduce dirt accumulation",
+        "Easy to apply"
+      ],
+      "stock": 35,
+      "sold": 86,
+      "rating": 4.9,
+      "reviewCount": 24,
+      "warranty": "No warranty",
+      "discount": 14,
+      "featured": true,
+      "isNew": true,
+      "tags": ["ceramic", "coating", "exterior", "car-care"],
+      "relatedProducts": [1, 3, 4]
+    },
+    {
+      "id": 3,
+      "name": "Premium Car Shampoo",
+      "brand": "PACE AUTO",
+      "category": "car-care",
+      "price": 350000,
+      "oldPrice": 420000,
+      "currency": "VND",
+      "image": "https://formula7.co.in/wp-content/uploads/2026/02/Formula7-Premium-Car-Shampoo-2.png",
+      "images": [
+        "https://formula7.co.in/wp-content/uploads/2026/02/Formula7-Premium-Car-Shampoo-2.png",
+        "https://formula7.co.in/wp-content/uploads/2026/02/Formula7-Premium-Car-Shampoo-2.png",
+        "https://formula7.co.in/wp-content/uploads/2026/02/Formula7-Premium-Car-Shampoo-2.png"
+      ],
+      "shortDescription": "Specialized cleaning solution for automotive exteriors.",
+      "description": "Premium Car Shampoo is an exterior cleaning solution designed to help remove dirt and common surface contaminants. Its foaming formula makes the washing process more convenient and is suitable for regular vehicle maintenance.",
+      "specifications": {
+        "volume": "1000ml",
+        "type": "Car Wash Shampoo",
+        "application": "Exterior",
+        "origin": "United States",
+        "scent": "Fresh"
+      },
+      "features": [
+        "Produces foam during washing",
+        "Helps remove dirt and grime",
+        "Suitable for various automotive paint finishes",
+        "Ideal for regular car washing"
+      ],
+      "stock": 60,
+      "sold": 210,
+      "rating": 4.7,
+      "reviewCount": 48,
+      "warranty": "No warranty",
+      "discount": 17,
+      "featured": true,
+      "isNew": false,
+      "tags": ["shampoo", "car-wash", "cleaning", "exterior"],
+      "relatedProducts": [1, 2, 4]
+    },
+    {
+      "id": 4,
+      "name": "Tire Shine Gel",
+      "brand": "PACE AUTO",
+      "category": "car-care",
+      "price": 290000,
+      "oldPrice": 350000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-004.png",
+      "images": [
+        "../assets/images/shop/product-004.png",
+        "../assets/images/shop/product-004-2.png",
+        "../assets/images/shop/product-004-3.png"
+      ],
+      "shortDescription": "Tire care gel that creates a deep black glossy finish.",
+      "description": "Tire Shine Gel is a tire care product that enhances the appearance of tire sidewalls, creating a glossy finish and an even black look. Its gel formula allows better control during application.",
+      "specifications": {
+        "volume": "500ml",
+        "type": "Tire Dressing Gel",
+        "application": "Tire Sidewall",
+        "origin": "Germany",
+        "finish": "Glossy"
+      },
+      "features": [
+        "Creates a deep black glossy finish",
+        "Easy-to-control gel formula",
+        "Helps maintain tire surfaces",
+        "Suitable for regular use"
+      ],
+      "stock": 42,
+      "sold": 97,
+      "rating": 4.6,
+      "reviewCount": 29,
+      "warranty": "No warranty",
+      "discount": 17,
+      "featured": false,
+      "isNew": false,
+      "tags": ["tire", "shine", "exterior", "detailing"],
+      "relatedProducts": [2, 3, 5]
+    },
+    {
+      "id": 5,
+      "name": "Interior Cleaning Brush Set",
+      "brand": "PACE AUTO",
+      "category": "car-care",
+      "price": 320000,
+      "oldPrice": 390000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-005.png",
+      "images": [
+        "../assets/images/shop/product-005.png",
+        "../assets/images/shop/product-005-2.png",
+        "../assets/images/shop/product-005-3.png"
+      ],
+      "shortDescription": "Specialized cleaning brush set for automotive interiors.",
+      "description": "The Interior Cleaning Brush Set includes multiple brushes in different sizes to help clean small and hard-to-reach areas inside the vehicle. It is suitable for dashboards, air vents, door gaps, and decorative details.",
+      "specifications": {
+        "quantity": "5 brushes",
+        "material": "Synthetic Bristles",
+        "handle": "ABS Plastic",
+        "origin": "China",
+        "color": "Black"
+      },
+      "features": [
+        "Multiple brush sizes",
+        "Soft bristles",
+        "Easy-to-handle grips",
+        "Suitable for various interior areas"
+      ],
+      "stock": 38,
+      "sold": 74,
+      "rating": 4.8,
+      "reviewCount": 19,
+      "warranty": "No warranty",
+      "discount": 18,
+      "featured": false,
+      "isNew": true,
+      "tags": ["brush", "interior", "cleaning", "detailing"],
+      "relatedProducts": [1, 3, 6]
+    },
+    {
+      "id": 6,
+      "name": "Portable Car Vacuum Cleaner",
+      "brand": "PACE AUTO",
+      "category": "accessories",
+      "price": 890000,
+      "oldPrice": 1050000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-006.png",
+      "images": [
+        "../assets/images/shop/product-006.png",
+        "../assets/images/shop/product-006-2.png",
+        "../assets/images/shop/product-006-3.png"
+      ],
+      "shortDescription": "Compact handheld vacuum cleaner designed for vehicles.",
+      "description": "The Portable Car Vacuum Cleaner is a compact handheld cleaning device designed to remove dust and small debris from vehicle interiors. It comes with multiple attachments to reach areas such as seat gaps and floor mats.",
+      "specifications": {
+        "power": "120W",
+        "voltage": "12V",
+        "capacity": "500ml",
+        "cableLength": "4.5m",
+        "origin": "China"
+      },
+      "features": [
+        "Compact design",
+        "Multiple vacuum attachments",
+        "Convenient interior cleaning",
+        "12V power supply"
+      ],
+      "stock": 20,
+      "sold": 63,
+      "rating": 4.7,
+      "reviewCount": 21,
+      "warranty": "12 months",
+      "discount": 15,
+      "featured": true,
+      "isNew": false,
+      "tags": ["vacuum", "interior", "cleaning", "accessories"],
+      "relatedProducts": [5, 7, 8]
+    },
+    {
+      "id": 7,
+      "name": "Magnetic Phone Holder",
+      "brand": "PACE AUTO",
+      "category": "accessories",
+      "price": 390000,
+      "oldPrice": 450000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-007.png",
+      "images": [
+        "../assets/images/shop/product-007.png",
+        "../assets/images/shop/product-007-2.png",
+        "../assets/images/shop/product-007-3.png"
+      ],
+      "shortDescription": "Magnetic phone holder designed for automotive interiors.",
+      "description": "The Magnetic Phone Holder is an accessory designed to secure a smartphone inside the vehicle. Its magnetic mounting system and rotating joint allow users to adjust the viewing angle, making it suitable for navigation and map applications.",
+      "specifications": {
+        "material": "Aluminum Alloy",
+        "mountType": "Dashboard Mount",
+        "rotation": "360 degrees",
+        "compatibility": "Magnetic Phones",
+        "origin": "China"
+      },
+      "features": [
+        "Magnetic mounting design",
+        "360-degree rotation",
+        "Compact size",
+        "Convenient installation"
+      ],
+      "stock": 55,
+      "sold": 143,
+      "rating": 4.6,
+      "reviewCount": 41,
+      "warranty": "6 months",
+      "discount": 13,
+      "featured": false,
+      "isNew": false,
+      "tags": ["phone-holder", "magnetic", "accessories", "interior"],
+      "relatedProducts": [6, 8, 9]
+    },
+    {
+      "id": 8,
+      "name": "Dual USB-C Car Charger",
+      "brand": "PACE AUTO",
+      "category": "accessories",
+      "price": 450000,
+      "oldPrice": 520000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-008.png",
+      "images": [
+        "../assets/images/shop/product-008.png",
+        "../assets/images/shop/product-008-2.png",
+        "../assets/images/shop/product-008-3.png"
+      ],
+      "shortDescription": "Compact dual-port USB-C car charger.",
+      "description": "The Dual USB-C Car Charger uses the vehicle's power outlet and features two USB-C ports for charging compatible devices. Its compact design takes up minimal space inside the vehicle.",
+      "specifications": {
+        "input": "12V-24V",
+        "output": "USB-C",
+        "ports": "2",
+        "power": "45W",
+        "origin": "China"
+      },
+      "features": [
+        "Two USB-C ports",
+        "Compact design",
+        "Supports compatible fast charging",
+        "Suitable for various vehicles"
+      ],
+      "stock": 47,
+      "sold": 112,
+      "rating": 4.8,
+      "reviewCount": 35,
+      "warranty": "12 months",
+      "discount": 13,
+      "featured": true,
+      "isNew": true,
+      "tags": ["charger", "usb-c", "accessories", "electronics"],
+      "relatedProducts": [6, 7, 9]
+    },
+    {
+      "id": 9,
+      "name": "Premium Leather Keychain",
+      "brand": "PACE AUTO",
+      "category": "accessories",
+      "price": 290000,
+      "oldPrice": 350000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-009.png",
+      "images": [
+        "../assets/images/shop/product-009.png",
+        "../assets/images/shop/product-009-2.png",
+        "../assets/images/shop/product-009-3.png"
+      ],
+      "shortDescription": "Premium leather keychain designed for automotive enthusiasts.",
+      "description": "The Premium Leather Keychain is a compact accessory featuring a leather strap and metal hardware. Its minimalist design makes it suitable for car keys or as a decorative accessory.",
+      "specifications": {
+        "material": "Genuine Leather",
+        "hardware": "Stainless Steel",
+        "length": "10cm",
+        "color": "Black",
+        "origin": "Italy"
+      },
+      "features": [
+        "Minimalist design",
+        "Metal hardware details",
+        "Premium leather finish",
+        "Suitable as a gift"
+      ],
+      "stock": 65,
+      "sold": 158,
+      "rating": 4.9,
+      "reviewCount": 52,
+      "warranty": "6 months",
+      "discount": 17,
+      "featured": false,
+      "isNew": false,
+      "tags": ["keychain", "leather", "accessories", "gift"],
+      "relatedProducts": [7, 8, 10]
+    },
+    {
+      "id": 10,
+      "name": "Carbon Fiber Interior Trim",
+      "brand": "PACE AUTO",
+      "category": "interior",
+      "price": 1250000,
+      "oldPrice": 1490000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-010.png",
+      "images": [
+        "../assets/images/shop/product-010.png",
+        "../assets/images/shop/product-010-2.png",
+        "../assets/images/shop/product-010-3.png"
+      ],
+      "shortDescription": "Carbon fiber-style decorative trim for automotive interiors.",
+      "description": "The Carbon Fiber Interior Trim is a decorative accessory set designed to add a sporty accent to the vehicle's cabin. Its carbon fiber pattern creates a modern appearance, making it suitable for vehicles with sporty interior designs.",
+      "specifications": {
+        "material": "ABS Plastic",
+        "finish": "Carbon Fiber Pattern",
+        "installation": "Adhesive Mount",
+        "color": "Black",
+        "origin": "China"
+      },
+      "features": [
+        "Carbon fiber pattern",
+        "Sporty design",
+        "Installation with specialized adhesive",
+        "Enhances interior appearance"
+      ],
+      "stock": 18,
+      "sold": 39,
+      "rating": 4.7,
+      "reviewCount": 14,
+      "warranty": "12 months",
+      "discount": 16,
+      "featured": true,
+      "isNew": true,
+      "tags": ["carbon-fiber", "interior", "trim", "decoration"],
+      "relatedProducts": [7, 9, 11]
+    },
+    {
+      "id": 11,
+      "name": "Ambient LED Interior Light Kit",
+      "brand": "PACE AUTO",
+      "category": "interior",
+      "price": 1590000,
+      "oldPrice": 1890000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-011.png",
+      "images": [
+        "../assets/images/shop/product-011.png",
+        "../assets/images/shop/product-011-2.png",
+        "../assets/images/shop/product-011-3.png"
+      ],
+      "shortDescription": "LED ambient lighting kit for automotive interiors.",
+      "description": "The Ambient LED Interior Light Kit is a decorative lighting system designed to create a personalized atmosphere inside the vehicle. It supports multiple color modes and can be controlled using the included controller.",
+      "specifications": {
+        "lightType": "RGB LED",
+        "voltage": "12V",
+        "control": "Remote Control",
+        "modes": "Multiple Colors",
+        "origin": "China"
+      },
+      "features": [
+        "Multiple color options",
+        "Adjustable lighting modes",
+        "Designed for automotive interiors",
+        "Creates a personalized atmosphere"
+      ],
+      "stock": 15,
+      "sold": 31,
+      "rating": 4.8,
+      "reviewCount": 12,
+      "warranty": "12 months",
+      "discount": 16,
+      "featured": true,
+      "isNew": true,
+      "tags": ["ambient-light", "led", "interior", "lighting"],
+      "relatedProducts": [9, 10, 12]
+    },
+    {
+      "id": 12,
+      "name": "Premium Leather Seat Cushion",
+      "brand": "PACE AUTO",
+      "category": "interior",
+      "price": 790000,
+      "oldPrice": 950000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-012.png",
+      "images": [
+        "../assets/images/shop/product-012.png",
+        "../assets/images/shop/product-012-2.png",
+        "../assets/images/shop/product-012-3.png"
+      ],
+      "shortDescription": "Premium leather seat cushion with an elegant design.",
+      "description": "The Premium Leather Seat Cushion is an accessory designed to improve seating comfort inside the vehicle. Its synthetic leather surface is easy to clean, while its design complements various automotive interior styles.",
+      "specifications": {
+        "material": "Synthetic Leather",
+        "filling": "High Density Foam",
+        "color": "Black",
+        "quantity": "1 piece",
+        "origin": "China"
+      },
+      "features": [
+        "Easy-to-clean surface",
+        "Minimalist design",
+        "Cushioned padding for added comfort",
+        "Suitable for various interior styles"
+      ],
+      "stock": 30,
+      "sold": 68,
+      "rating": 4.7,
+      "reviewCount": 26,
+      "warranty": "6 months",
+      "discount": 17,
+      "featured": false,
+      "isNew": false,
+      "tags": ["seat-cushion", "leather", "interior", "comfort"],
+      "relatedProducts": [9, 10, 11]
+    },
+
+    {
+      "id": 13,
+      "name": "Premium Glass Cleaner",
+      "brand": "PACE AUTO",
+      "category": "car-care",
+      "price": 280000,
+      "oldPrice": 340000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-013.png",
+      "images": [
+        "../assets/images/shop/product-013.png",
+        "../assets/images/shop/product-013-2.png",
+        "../assets/images/shop/product-013-3.png"
+      ],
+      "shortDescription": "Specialized glass cleaner for automotive windows and mirrors.",
+      "description": "Premium Glass Cleaner is designed to remove fingerprints, dust, and common stains from automotive glass surfaces. Its quick-drying formula helps leave windows and mirrors with a clear, streak-free finish.",
+      "specifications": {
+        "volume": "500ml",
+        "type": "Glass Cleaning Solution",
+        "application": "Windows and Mirrors",
+        "origin": "Germany",
+        "finish": "Streak-Free"
+      },
+      "features": [
+        "Helps remove fingerprints and stains",
+        "Quick-drying formula",
+        "Suitable for automotive glass",
+        "Leaves a clear finish"
+      ],
+      "stock": 45,
+      "sold": 92,
+      "rating": 4.7,
+      "reviewCount": 23,
+      "warranty": "No warranty",
+      "discount": 18,
+      "featured": false,
+      "isNew": true,
+      "tags": ["glass-cleaner", "windows", "cleaning", "car-care"],
+      "relatedProducts": [1, 2, 3]
+    },
+    {
+      "id": 14,
+      "name": "Premium Dashboard Cleaner",
+      "brand": "PACE AUTO",
+      "category": "car-care",
+      "price": 310000,
+      "oldPrice": 370000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-014.png",
+      "images": [
+        "../assets/images/shop/product-014.png",
+        "../assets/images/shop/product-014-2.png",
+        "../assets/images/shop/product-014-3.png"
+      ],
+      "shortDescription": "Interior cleaning solution for dashboards and plastic surfaces.",
+      "description": "Premium Dashboard Cleaner is formulated for cleaning common automotive interior surfaces such as dashboards, door panels, and plastic trims. It helps remove dust and everyday stains while maintaining a clean appearance.",
+      "specifications": {
+        "volume": "500ml",
+        "type": "Interior Cleaner",
+        "application": "Dashboard and Plastic Trim",
+        "origin": "United States",
+        "finish": "Natural"
+      },
+      "features": [
+        "Suitable for common interior surfaces",
+        "Helps remove everyday dirt",
+        "Easy spray application",
+        "Convenient for regular maintenance"
+      ],
+      "stock": 40,
+      "sold": 81,
+      "rating": 4.8,
+      "reviewCount": 27,
+      "warranty": "No warranty",
+      "discount": 16,
+      "featured": true,
+      "isNew": false,
+      "tags": ["dashboard", "interior", "cleaner", "car-care"],
+      "relatedProducts": [5, 13, 15]
+    },
+    {
+      "id": 15,
+      "name": "Microfiber Drying Towel",
+      "brand": "PACE AUTO",
+      "category": "car-care",
+      "price": 390000,
+      "oldPrice": 460000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-015.png",
+      "images": [
+        "../assets/images/shop/product-015.png",
+        "../assets/images/shop/product-015-2.png",
+        "../assets/images/shop/product-015-3.png"
+      ],
+      "shortDescription": "Large microfiber towel designed for drying vehicle surfaces.",
+      "description": "The Microfiber Drying Towel is designed to absorb water from automotive paint, glass, and exterior surfaces after washing. Its large format provides convenient coverage during vehicle drying.",
+      "specifications": {
+        "material": "Microfiber",
+        "size": "60 x 90 cm",
+        "weight": "500 GSM",
+        "color": "Dark Gray",
+        "origin": "South Korea"
+      },
+      "features": [
+        "High water absorption",
+        "Large drying surface",
+        "Soft microfiber construction",
+        "Washable and reusable"
+      ],
+      "stock": 36,
+      "sold": 105,
+      "rating": 4.9,
+      "reviewCount": 38,
+      "warranty": "No warranty",
+      "discount": 15,
+      "featured": false,
+      "isNew": true,
+      "tags": ["microfiber", "drying-towel", "cleaning", "detailing"],
+      "relatedProducts": [1, 3, 13]
+    },
+    {
+      "id": 16,
+      "name": "Digital Tire Pressure Gauge",
+      "brand": "PACE AUTO",
+      "category": "accessories",
+      "price": 490000,
+      "oldPrice": 580000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-016.png",
+      "images": [
+        "../assets/images/shop/product-016.png",
+        "../assets/images/shop/product-016-2.png",
+        "../assets/images/shop/product-016-3.png"
+      ],
+      "shortDescription": "Digital gauge for checking automotive tire pressure.",
+      "description": "The Digital Tire Pressure Gauge is a compact measuring device designed to display tire pressure readings on a digital screen. Its portable design makes it convenient for routine vehicle maintenance.",
+      "specifications": {
+        "display": "LCD Digital Screen",
+        "measurementUnits": "PSI, BAR, KPA",
+        "power": "Battery Powered",
+        "material": "ABS Plastic",
+        "origin": "China"
+      },
+      "features": [
+        "Digital pressure display",
+        "Multiple measurement units",
+        "Compact and portable",
+        "Easy-to-read screen"
+      ],
+      "stock": 28,
+      "sold": 57,
+      "rating": 4.7,
+      "reviewCount": 18,
+      "warranty": "12 months",
+      "discount": 16,
+      "featured": true,
+      "isNew": true,
+      "tags": ["tire-pressure", "digital", "maintenance", "accessories"],
+      "relatedProducts": [6, 7, 17]
+    },
+    {
+      "id": 17,
+      "name": "Emergency Car Tool Kit",
+      "brand": "PACE AUTO",
+      "category": "accessories",
+      "price": 790000,
+      "oldPrice": 920000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-017.png",
+      "images": [
+        "../assets/images/shop/product-017.png",
+        "../assets/images/shop/product-017-2.png",
+        "../assets/images/shop/product-017-3.png"
+      ],
+      "shortDescription": "Compact collection of essential tools for vehicle emergencies.",
+      "description": "The Emergency Car Tool Kit includes a selection of basic automotive tools organized in a portable storage case. It is designed to help drivers keep commonly used tools available for routine situations.",
+      "specifications": {
+        "quantity": "12 pieces",
+        "caseMaterial": "Hard Plastic",
+        "color": "Black and Red",
+        "storage": "Portable Carrying Case",
+        "origin": "China"
+      },
+      "features": [
+        "Multiple basic automotive tools",
+        "Portable storage case",
+        "Organized tool compartments",
+        "Compact design"
+      ],
+      "stock": 22,
+      "sold": 46,
+      "rating": 4.6,
+      "reviewCount": 16,
+      "warranty": "6 months",
+      "discount": 14,
+      "featured": false,
+      "isNew": false,
+      "tags": ["tool-kit", "emergency", "maintenance", "accessories"],
+      "relatedProducts": [6, 16, 18]
+    },
+    {
+      "id": 18,
+      "name": "Portable LED Work Light",
+      "brand": "PACE AUTO",
+      "category": "accessories",
+      "price": 650000,
+      "oldPrice": 780000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-018.png",
+      "images": [
+        "../assets/images/shop/product-018.png",
+        "../assets/images/shop/product-018-2.png",
+        "../assets/images/shop/product-018-3.png"
+      ],
+      "shortDescription": "Rechargeable LED work light for automotive maintenance areas.",
+      "description": "The Portable LED Work Light provides additional illumination for vehicle inspection and general maintenance areas. Its rechargeable design and adjustable stand make it convenient for different working environments.",
+      "specifications": {
+        "lightType": "LED",
+        "power": "10W",
+        "battery": "Rechargeable Lithium Battery",
+        "chargingPort": "USB-C",
+        "origin": "China"
+      },
+      "features": [
+        "Rechargeable design",
+        "Adjustable light angle",
+        "Portable construction",
+        "Suitable for maintenance areas"
+      ],
+      "stock": 25,
+      "sold": 49,
+      "rating": 4.8,
+      "reviewCount": 20,
+      "warranty": "12 months",
+      "discount": 17,
+      "featured": true,
+      "isNew": true,
+      "tags": ["led", "work-light", "rechargeable", "accessories"],
+      "relatedProducts": [16, 17, 19]
+    },
+    {
+      "id": 19,
+      "name": "Premium Car Floor Mats",
+      "brand": "PACE AUTO",
+      "category": "interior",
+      "price": 1490000,
+      "oldPrice": 1750000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-019.png",
+      "images": [
+        "../assets/images/shop/product-019.png",
+        "../assets/images/shop/product-019-2.png",
+        "../assets/images/shop/product-019-3.png"
+      ],
+      "shortDescription": "Custom-style floor mats designed for automotive interiors.",
+      "description": "Premium Car Floor Mats are designed to cover vehicle footwells and help protect the original carpeting from everyday dirt and moisture. Their textured surface provides a practical and clean appearance.",
+      "specifications": {
+        "material": "TPE",
+        "quantity": "4 pieces",
+        "color": "Black",
+        "application": "Vehicle Floor",
+        "origin": "China"
+      },
+      "features": [
+        "Covers common vehicle footwell areas",
+        "Textured surface",
+        "Easy-to-clean material",
+        "Modern interior appearance"
+      ],
+      "stock": 16,
+      "sold": 34,
+      "rating": 4.8,
+      "reviewCount": 13,
+      "warranty": "12 months",
+      "discount": 15,
+      "featured": true,
+      "isNew": false,
+      "tags": ["floor-mats", "interior", "protection", "accessories"],
+      "relatedProducts": [10, 11, 12]
+    },
+    {
+      "id": 20,
+      "name": "Sport Steering Wheel Cover",
+      "brand": "PACE AUTO",
+      "category": "interior",
+      "price": 590000,
+      "oldPrice": 690000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-020.png",
+      "images": [
+        "../assets/images/shop/product-020.png",
+        "../assets/images/shop/product-020-2.png",
+        "../assets/images/shop/product-020-3.png"
+      ],
+      "shortDescription": "Sport-inspired steering wheel cover with a textured finish.",
+      "description": "The Sport Steering Wheel Cover is designed to add a sporty accent to the vehicle interior. Its textured outer surface provides a comfortable grip and helps protect the original steering wheel finish.",
+      "specifications": {
+        "material": "Synthetic Leather",
+        "compatibility": "Universal Fit",
+        "color": "Black",
+        "finish": "Textured",
+        "origin": "China"
+      },
+      "features": [
+        "Sport-inspired design",
+        "Textured grip surface",
+        "Helps protect the steering wheel",
+        "Easy-to-clean material"
+      ],
+      "stock": 32,
+      "sold": 71,
+      "rating": 4.7,
+      "reviewCount": 25,
+      "warranty": "6 months",
+      "discount": 14,
+      "featured": false,
+      "isNew": true,
+      "tags": ["steering-wheel", "interior", "sport", "accessories"],
+      "relatedProducts": [10, 12, 19]
+    },
+    {
+      "id": 21,
+      "name": "Premium Car Seat Organizer",
+      "brand": "PACE AUTO",
+      "category": "interior",
+      "price": 420000,
+      "oldPrice": 500000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-021.png",
+      "images": [
+        "../assets/images/shop/product-021.png",
+        "../assets/images/shop/product-021-2.png",
+        "../assets/images/shop/product-021-3.png"
+      ],
+      "shortDescription": "Practical organizer for keeping automotive interiors tidy.",
+      "description": "The Premium Car Seat Organizer provides additional storage compartments for small personal belongings and travel essentials. Its compact design helps keep frequently used items organized inside the vehicle.",
+      "specifications": {
+        "material": "Oxford Fabric",
+        "compartments": "Multiple Pockets",
+        "installation": "Seat Back Attachment",
+        "color": "Black",
+        "origin": "China"
+      },
+      "features": [
+        "Multiple storage compartments",
+        "Convenient seat-back installation",
+        "Compact design",
+        "Easy-to-clean fabric"
+      ],
+      "stock": 41,
+      "sold": 88,
+      "rating": 4.6,
+      "reviewCount": 30,
+      "warranty": "6 months",
+      "discount": 16,
+      "featured": false,
+      "isNew": false,
+      "tags": ["organizer", "storage", "interior", "accessories"],
+      "relatedProducts": [9, 10, 12]
+    },
+    {
+      "id": 22,
+      "name": "Automotive Miniature Display Model",
+      "brand": "PACE AUTO",
+      "category": "decoration",
+      "price": 990000,
+      "oldPrice": 1190000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-022.png",
+      "images": [
+        "../assets/images/shop/product-022.png",
+        "../assets/images/shop/product-022-2.png",
+        "../assets/images/shop/product-022-3.png"
+      ],
+      "shortDescription": "Detailed miniature car model for collectors and enthusiasts.",
+      "description": "The Automotive Miniature Display Model is a decorative collectible featuring detailed exterior styling and a display base. It is designed for automotive enthusiasts who want to showcase their interest in vehicle design.",
+      "specifications": {
+        "scale": "1:24",
+        "material": "Die-cast Metal and ABS",
+        "color": "Black",
+        "displayBase": "Included",
+        "origin": "China"
+      },
+      "features": [
+        "Detailed exterior design",
+        "Display base included",
+        "Suitable for collectors",
+        "Decorative display piece"
+      ],
+      "stock": 14,
+      "sold": 29,
+      "rating": 4.9,
+      "reviewCount": 11,
+      "warranty": "No warranty",
+      "discount": 17,
+      "featured": true,
+      "isNew": true,
+      "tags": ["miniature", "model-car", "decoration", "collectible"],
+      "relatedProducts": [9, 23, 24]
+    },
+    {
+      "id": 23,
+      "name": "Automotive Wall Art Poster",
+      "brand": "PACE AUTO",
+      "category": "decoration",
+      "price": 350000,
+      "oldPrice": 420000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-023.png",
+      "images": [
+        "../assets/images/shop/product-023.png",
+        "../assets/images/shop/product-023-2.png",
+        "../assets/images/shop/product-023-3.png"
+      ],
+      "shortDescription": "Modern automotive artwork for garages and personal spaces.",
+      "description": "The Automotive Wall Art Poster features a modern vehicle-inspired design printed on quality poster paper. It is suitable for decorating garages, offices, bedrooms, and automotive-themed spaces.",
+      "specifications": {
+        "material": "Premium Poster Paper",
+        "size": "50 x 70 cm",
+        "orientation": "Portrait",
+        "frame": "Not Included",
+        "origin": "Vietnam"
+      },
+      "features": [
+        "Automotive-inspired artwork",
+        "High-resolution printing",
+        "Suitable for wall display",
+        "Modern decorative style"
+      ],
+      "stock": 50,
+      "sold": 96,
+      "rating": 4.8,
+      "reviewCount": 22,
+      "warranty": "No warranty",
+      "discount": 17,
+      "featured": false,
+      "isNew": false,
+      "tags": ["poster", "wall-art", "decoration", "automotive"],
+      "relatedProducts": [22, 24, 9]
+    },
+    {
+      "id": 24,
+      "name": "Premium Carbon Fiber Key Tray",
+      "brand": "PACE AUTO",
+      "category": "decoration",
+      "price": 690000,
+      "oldPrice": 820000,
+      "currency": "VND",
+      "image": "../assets/images/shop/product-024.png",
+      "images": [
+        "../assets/images/shop/product-024.png",
+        "../assets/images/shop/product-024-2.png",
+        "../assets/images/shop/product-024-3.png"
+      ],
+      "shortDescription": "Decorative tray for organizing car keys and small accessories.",
+      "description": "The Premium Carbon Fiber Key Tray is a compact desktop accessory designed to hold car keys, coins, and other small personal belongings. Its carbon fiber-style finish adds a sporty automotive accent to desks and entryway surfaces.",
+      "specifications": {
+        "material": "ABS Plastic",
+        "finish": "Carbon Fiber Pattern",
+        "size": "22 x 15 cm",
+        "color": "Black",
+        "origin": "China"
+      },
+      "features": [
+        "Carbon fiber-style finish",
+        "Compact storage design",
+        "Suitable for keys and small items",
+        "Modern automotive appearance"
+      ],
+      "stock": 27,
+      "sold": 43,
+      "rating": 4.7,
+      "reviewCount": 15,
+      "warranty": "6 months",
+      "discount": 16,
+      "featured": false,
+      "isNew": true,
+      "tags": ["key-tray", "carbon-fiber", "decoration", "automotive"],
+      "relatedProducts": [9, 10, 22]
+    }
+  ]
+}

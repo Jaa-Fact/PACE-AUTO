@@ -1,0 +1,1205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: 0.2s;
+  text-decoration: none;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #ffffff;
+  color: rgb(37, 50, 65);
+}
+
+.container {
+  width: 90%;
+  max-width: 1280px;
+  margin: auto;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #1c2733;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #7dbcff;
+}
+
+/* HEADER */
+
+.header-top {
+  height: 55px;
+  background-color: rgb(37, 50, 65);
+  border-bottom: 1px solid #1c2733;
+}
+
+.header-top .container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.header-info {
+  display: flex;
+  align-items: center;
+  margin-right: 25px;
+}
+
+.header-info p {
+  padding: 0 20px;
+  color: #6f7b87;
+  font-size: 12px;
+  letter-spacing: 1px;
+  border-right: 1px solid #858585;
+}
+
+/* LOGIN */
+
+.login {
+  height: 48px;
+  min-width: 100px;
+  padding: 0 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(37, 50, 65);
+  border-left: 1px solid #1c2733;
+  color: #7dbcff;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.login:hover {
+  background-color: #7dbcff;
+  color: rgb(37, 50, 65);
+}
+
+/* GUEST */
+
+#account-link.logged-in {
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: transparent;
+}
+
+#account-link.logged-in:hover {
+  background-color: transparent;
+}
+
+#account-link.logged-in .header-avatar {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  min-height: 40px;
+  display: block;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* MAIN HEADER */
+
+#header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgb(37, 50, 65);
+}
+
+.header-main {
+  height: 82px;
+  background-color: white;
+  border-bottom: 1px solid #b8c2cc;
+}
+
+.header-main .container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: rgb(37, 50, 65);
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+.logo img {
+  width: 65px;
+  height: 65px;
+  display: block;
+  object-fit: contain;
+}
+
+.logo-text {
+  color: rgb(37, 50, 65);
+}
+
+.logo-text span {
+  color: #0057a8;
+}
+
+/* NAVIGATION */
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 15px 14px;
+  color: rgb(37, 50, 65);
+  font-size: 14px;
+  letter-spacing: 1.5px;
+}
+
+.arrow {
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  margin-top: -4px;
+  transition: 0.2s;
+}
+
+/* DROPDOWN */
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 190px;
+  padding: 8px 0;
+  background-color: white;
+  border: 1px solid #b8c2cc;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: 0.2s;
+  z-index: 1001;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 12px 18px;
+  color: rgb(37, 50, 65);
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+/* ACTIVE */
+
+.nav-link.active {
+  color: #0057a8;
+}
+
+.nav-bar:hover .nav-link.active {
+  color: rgb(37, 50, 65);
+}
+
+/* HOVER */
+
+.nav-link:hover,
+.dropdown-menu a:hover {
+  color: #0057a8;
+}
+
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.nav-dropdown:hover .arrow,
+.nav-dropdown:focus-within .arrow {
+  transform: rotate(225deg);
+  margin-top: 4px;
+}
+
+/* MAIN */
+
+#main {
+  padding: 48px 0 75px;
+  background-color: #ffffff;
+}
+
+/* PROFILE HEADING */
+
+.profile-heading {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.profile-heading h1 {
+  color: rgb(37, 50, 65);
+  font-size: 28px;
+  letter-spacing: 4px;
+  white-space: nowrap;
+}
+
+.heading-line {
+  flex: 1;
+  height: 1px;
+  background-color: #b8c2cc;
+}
+
+/* PROFILE LAYOUT */
+
+.profile-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.78fr) minmax(0, 1.55fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* LEFT CARD */
+
+.profile-sidebar {
+  min-height: 0;
+  padding: 30px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: hidden;
+  background-color: rgb(37, 50, 65);
+  border: 1px solid #1c2733;
+  border-radius: 3px;
+}
+
+/* AVATAR */
+
+.avatar-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.avatar-frame {
+  position: relative;
+  width: 190px;
+  height: 190px;
+  overflow: hidden;
+  border: 2px solid #7dbcff;
+  border-radius: 50%;
+  background-color: #1c2733;
+  cursor: grab;
+  touch-action: none;
+}
+
+.avatar-frame:active {
+  cursor: grabbing;
+}
+
+.avatar-frame img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: var(--avatar-x, 50%) var(--avatar-y, 50%);
+  pointer-events: none;
+  user-select: none;
+}
+
+.upload-button {
+  margin-top: 20px;
+  padding: 14px 28px;
+  border: 1px solid #7dbcff;
+  color: #7dbcff;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+}
+
+.upload-button:hover {
+  background-color: #7dbcff;
+  color: rgb(37, 50, 65);
+}
+
+/* ACCOUNT IDENTITY */
+
+.account-identity {
+  margin-top: 28px;
+  text-align: center;
+}
+
+.identity-label {
+  color: #6f7b87;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.account-identity h2 {
+  margin-top: 10px;
+  color: #ffffff;
+  font-size: 23px;
+  letter-spacing: 2px;
+  overflow-wrap: anywhere;
+}
+
+.account-identity p {
+  margin-top: 9px;
+  color: #7dbcff;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.sidebar-divider {
+  height: 1px;
+  margin: 28px 0;
+  background-color: #394552;
+}
+
+/* ACCOUNT STATUS */
+
+.account-status {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  background-color: #1c2733;
+  border: 1px solid #394552;
+}
+
+.status-indicator {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #53d69a;
+}
+
+.status-label {
+  color: #6f7b87;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.account-status p {
+  margin-top: 5px;
+  color: #ffffff;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.status-tag {
+  margin-left: auto;
+  padding: 6px 9px;
+  border: 1px solid #53d69a;
+  color: #53d69a;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+/* RIGHT CARD */
+
+.profile-details {
+  min-width: 0;
+  padding: 32px;
+  background-color: rgb(37, 50, 65);
+  border: 1px solid #1c2733;
+  border-radius: 3px;
+}
+
+.details-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #1c2733;
+}
+
+.details-heading h2 {
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+/* PROFILE ITEMS */
+
+.profile-content {
+  padding: 0;
+  background: transparent;
+  border: none;
+}
+
+.profile-item {
+  min-height: 128px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 18px;
+  border-bottom: 1px solid #394552;
+}
+
+.profile-item:hover {
+  background-color: #394552;
+}
+
+.profile-item-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.profile-label {
+  margin-bottom: 12px;
+  color: #aab7c4;
+  font-size: 12px;
+  letter-spacing: 1.8px;
+}
+
+.profile-value {
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+  overflow-wrap: anywhere;
+}
+
+.profile-input {
+  display: none;
+  width: 100%;
+  max-width: none;
+  height: 50px;
+  padding: 0 16px;
+  background-color: #1c2733;
+  border: 1px solid #6f7b87;
+  color: #ffffff;
+  font-size: 16px;
+  outline: none;
+}
+
+.profile-input:focus {
+  border-color: #7dbcff;
+}
+
+.profile-input::placeholder {
+  color: #aab7c4;
+}
+
+/* PASSWORD FIELDS */
+
+.password-fields {
+  display: none;
+  width: 100%;
+  max-width: 540px;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.password-fields .profile-input {
+  display: block;
+}
+
+/* ACTION BUTTONS */
+
+.profile-actions {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+
+.profile-actions button {
+  min-width: 78px;
+  height: 42px;
+  padding: 0 15px;
+  background-color: transparent;
+  border: 1px solid #6f7b87;
+  color: #aab7c4;
+  font-size: 11px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.profile-actions button:hover {
+  border-color: #7dbcff;
+  background-color: #7dbcff;
+  color: rgb(37, 50, 65);
+}
+
+.save-button {
+  border-color: #7dbcff !important;
+  color: #7dbcff !important;
+}
+
+.save-button:hover {
+  background-color: #7dbcff !important;
+  color: rgb(37, 50, 65) !important;
+}
+
+.save-button,
+.cancel-button {
+  display: none;
+}
+
+/* MESSAGE */
+
+#profile-message {
+  min-height: 22px;
+  margin-top: 14px;
+  color: #7dbcff;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+/* DETAILS FOOTER */
+
+.details-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid #1c2733;
+}
+
+#logout-button {
+  min-width: 135px;
+  height: 45px;
+  padding: 0 18px;
+  background-color: transparent;
+  border: 1px solid #7dbcff;
+  color: #7dbcff;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+}
+
+#logout-button:hover {
+  background-color: #7dbcff;
+  color: rgb(37, 50, 65);
+}
+
+/* MY GARAGE */
+
+.garage-section {
+  margin-top: 65px;
+}
+
+.garage-heading {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 28px;
+}
+
+.garage-heading h2 {
+  color: rgb(37, 50, 65);
+  font-size: 25px;
+  letter-spacing: 4px;
+  white-space: nowrap;
+}
+
+/* GARAGE TABS */
+
+.garage-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #b8c2cc;
+}
+
+.garage-tab {
+  min-width: 145px;
+  padding: 15px 22px;
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: #6f7b87;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+}
+
+.garage-tab span {
+  margin-right: 8px;
+  font-size: 15px;
+}
+
+.garage-tab:hover,
+.garage-tab.active {
+  color: #0057a8;
+}
+
+.garage-tab.active {
+  border-bottom-color: #0057a8;
+}
+
+/* GARAGE CONTENT */
+
+.garage-panel {
+  display: none;
+}
+
+.garage-panel.active {
+  display: block;
+}
+
+.garage-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* GARAGE CARD */
+
+.garage-card {
+  min-width: 0;
+  overflow: hidden;
+  background-color: #ffffff;
+  border: 1px solid #d5dce3;
+}
+
+.garage-card-link {
+  display: block;
+  color: rgb(37, 50, 65);
+}
+
+.garage-card-image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  display: block;
+  object-fit: cover;
+  background-color: #eaf2f8;
+}
+
+.garage-card-info {
+  padding: 17px 18px 12px;
+}
+
+.garage-card-info p {
+  margin-bottom: 7px;
+  color: #6f7b87;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.garage-card-info h3 {
+  margin-bottom: 8px;
+  color: rgb(37, 50, 65);
+  font-size: 17px;
+  letter-spacing: 0.5px;
+  overflow-wrap: anywhere;
+}
+
+.garage-card-info span {
+  color: #0057a8;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.garage-remove {
+  width: calc(100% - 36px);
+  height: 38px;
+  margin: 0 18px 17px;
+  background-color: transparent;
+  border: 1px solid #aab7c4;
+  color: #6f7b87;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+}
+
+.garage-remove:hover {
+  background-color: #1c2733;
+  border-color: #1c2733;
+  color: #ffffff;
+}
+
+/* EMPTY GARAGE */
+
+.garage-empty {
+  display: none;
+  padding: 55px 20px;
+  background-color: #eaf2f8;
+  border: 1px solid #d5dce3;
+  color: #6f7b87;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+/* FOOTER */
+
+#footer {
+  background-color: rgb(37, 50, 65);
+  padding: 35px 0 15px;
+  border-top: 1px solid #1c2733;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footer-brand {
+  width: 30%;
+}
+
+.footer-brand h2 {
+  color: #ffffff;
+  font-size: 28px;
+  letter-spacing: 4px;
+}
+
+.footer-brand h2 span {
+  color: #7dbcff;
+}
+
+.footer-column {
+  width: 18%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-column h3 {
+  margin-bottom: 7px;
+  color: #ffffff;
+  font-size: 14px;
+  letter-spacing: 2px;
+  line-height: 18px;
+}
+
+.footer-column a,
+.footer-column p {
+  color: #6f7b87;
+  font-size: 12px;
+  letter-spacing: 1px;
+  line-height: 18px;
+  white-space: nowrap;
+}
+
+.footer-column a:hover {
+  color: #7dbcff;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  padding-top: 12px;
+  border-top: 1px solid #1c2733;
+  color: #6f7b87;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+/* RESPONSIVE 1200PX */
+
+@media (max-width: 1200px) {
+  .container {
+    width: 92%;
+  }
+
+  .profile-layout {
+    grid-template-columns: minmax(250px, 0.75fr) minmax(0, 1.4fr);
+  }
+
+  .profile-sidebar {
+    padding: 26px 20px;
+  }
+
+  .profile-details {
+    padding: 28px;
+  }
+
+  .avatar-frame {
+    width: 180px;
+    height: 180px;
+  }
+
+  .profile-item {
+    padding: 22px 12px;
+  }
+
+  .profile-actions button {
+    min-width: 68px;
+    padding: 0 10px;
+  }
+
+  .nav-link {
+    padding: 14px 11px;
+    font-size: 12px;
+  }
+
+  .dropdown-menu {
+    min-width: 170px;
+  }
+
+  .dropdown-menu a {
+    padding: 12px 15px;
+    font-size: 11px;
+  }
+
+  .garage-grid {
+    gap: 18px;
+  }
+}
+
+/* RESPONSIVE 900PX */
+
+@media (max-width: 900px) {
+  .header-info {
+    margin-right: 10px;
+  }
+
+  .header-info p {
+    padding: 0 10px;
+    font-size: 10px;
+  }
+
+  .login {
+    padding: 0 15px;
+  }
+
+  .logo {
+    gap: 8px;
+    font-size: 22px;
+    letter-spacing: 3px;
+  }
+
+  .nav-bar {
+    gap: 0;
+  }
+
+  .nav-link {
+    padding: 12px 8px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    gap: 5px;
+  }
+
+  .arrow {
+    width: 6px;
+    height: 6px;
+  }
+
+  .dropdown-menu {
+    min-width: 145px;
+  }
+
+  .dropdown-menu a {
+    padding: 11px 12px;
+    font-size: 10px;
+  }
+
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-sidebar {
+    min-height: 0;
+    padding: 28px;
+  }
+
+  .profile-item {
+    align-items: center;
+    flex-direction: row;
+  }
+
+  .profile-item-info {
+    width: 100%;
+  }
+
+  .profile-actions {
+    width: auto;
+  }
+
+  .garage-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-top {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .footer-brand {
+    width: 100%;
+  }
+
+  .footer-column {
+    width: 22%;
+  }
+}
+
+/* RESPONSIVE 600PX */
+
+@media (max-width: 600px) {
+  .container {
+    width: 92%;
+  }
+
+  .header-top {
+    display: none;
+  }
+
+  .header-main {
+    height: 70px;
+  }
+
+  .logo {
+    font-size: 19px;
+    letter-spacing: 2px;
+  }
+
+  .logo img {
+    width: 55px;
+    height: 55px;
+  }
+
+  .nav-bar {
+    gap: 0;
+  }
+
+  .nav-link {
+    padding: 7px 6px;
+    font-size: 9px;
+    letter-spacing: 0.8px;
+    gap: 4px;
+  }
+
+  .arrow {
+    width: 5px;
+    height: 5px;
+  }
+
+  .dropdown-menu {
+    min-width: 120px;
+  }
+
+  .dropdown-menu a {
+    padding: 10px;
+    font-size: 9px;
+  }
+
+  #main {
+    padding: 35px 0 55px;
+  }
+
+  .profile-heading {
+    gap: 14px;
+    margin-bottom: 22px;
+  }
+
+  .profile-heading h1 {
+    font-size: 21px;
+    letter-spacing: 2px;
+  }
+
+  .profile-sidebar {
+    padding: 25px 20px;
+  }
+
+  .avatar-frame {
+    width: 165px;
+    height: 165px;
+  }
+
+  .profile-details {
+    padding: 22px 17px;
+  }
+
+  .details-heading h2 {
+    font-size: 21px;
+  }
+
+  .profile-item {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 16px;
+    padding: 22px 8px;
+  }
+
+  .profile-label {
+    font-size: 11px;
+  }
+
+  .profile-value {
+    font-size: 17px;
+  }
+
+  .profile-input {
+    height: 49px;
+    font-size: 15px;
+  }
+
+  .password-fields {
+    max-width: none;
+  }
+
+  .profile-actions {
+    width: 100%;
+  }
+
+  .profile-actions button {
+    flex: 1;
+    height: 42px;
+  }
+
+  .details-footer {
+    align-items: stretch;
+  }
+
+  #logout-button {
+    width: 100%;
+  }
+
+  /* GARAGE */
+
+  .garage-section {
+    margin-top: 45px;
+  }
+
+  .garage-heading {
+    gap: 14px;
+    margin-bottom: 22px;
+  }
+
+  .garage-heading h2 {
+    font-size: 20px;
+    letter-spacing: 2px;
+  }
+
+  .garage-tabs {
+    gap: 0;
+  }
+
+  .garage-tab {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 8px;
+    font-size: 10px;
+  }
+
+  .garage-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .garage-card-info {
+    padding: 15px;
+  }
+
+  .garage-remove {
+    width: calc(100% - 30px);
+    margin: 0 15px 15px;
+  }
+
+  .garage-empty {
+    padding: 40px 15px;
+    font-size: 11px;
+  }
+
+  /* FOOTER */
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 18px;
+  }
+
+  .footer-brand {
+    width: 100%;
+    grid-column: 1 / -1;
+  }
+
+  .footer-column {
+    width: 100%;
+  }
+
+  .footer-column a,
+  .footer-column p {
+    white-space: normal;
+  }
+
+  .footer-bottom {
+    gap: 15px;
+    flex-direction: column;
+  }
+}
+
+/* RESPONSIVE 400PX */
+
+@media (max-width: 400px) {
+  .logo {
+    gap: 5px;
+    font-size: 16px;
+    letter-spacing: 1px;
+  }
+
+  .logo img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .nav-link {
+    padding: 7px 4px;
+    font-size: 8px;
+  }
+
+  .profile-heading h1 {
+    font-size: 18px;
+  }
+
+  .garage-heading h2 {
+    font-size: 18px;
+  }
+
+  .garage-tab {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .account-status {
+    padding: 14px 10px;
+  }
+
+  .status-tag {
+    padding: 5px 6px;
+    font-size: 9px;
+  }
+}

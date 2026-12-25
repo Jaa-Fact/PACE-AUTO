@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Sign In | PACE AUTO</title>
+
+    <link rel="stylesheet" href="../assets/css/signin.css" />
+  </head>
+
+  <body>
+    <div id="main">
+      <!-- SIGN IN -->
+
+      <div id="login-form">
+        <h2>WELCOME BACK</h2>
+
+        <div class="input-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" />
+          <p id="name-error" class="error-message"></p>
+        </div>
+
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" />
+          <p id="password-error" class="error-message"></p>
+        </div>
+
+        <div class="forgot">
+          <a href="#">Forgot Password?</a>
+        </div>
+
+        <button class="login-btn" type="button">SIGN IN</button>
+
+        <button type="button" id="guest-button" class="guest-button">
+          CONTINUE AS GUEST
+        </button>
+
+        <div class="nav">
+          Don't have an account?
+          <a href="signup.html">SIGN UP</a>
+        </div>
+      </div>
+
+      <!-- LOGO -->
+
+      <div id="logo">
+        <h1>P<span>Λ</span>CE AUTO</h1>
+
+        <img
+          src="../assets/images/pagani-utopia-roadster.png"
+          alt="Pagani Utopia Roadster"
+        />
+      </div>
+    </div>
+
+    <script type="module" src="../assets/js/user.js"></script>
+    <script type="module" src="../assets/js/signin.js"></script>
+    <script src="../assets/js/account.js"></script>
+  </body>
+</html>

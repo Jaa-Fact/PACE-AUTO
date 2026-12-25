@@ -1,0 +1,316 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  transition: 0.2s;
+}
+
+#main {
+  display: flex;
+
+  width: 100%;
+  min-height: 100vh;
+
+  background-color: #f5f7fa;
+}
+
+/* SIGN IN */
+
+#login-form {
+  width: 50%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 60px 10%;
+
+  color: #111111;
+
+  background-color: #ffffff;
+}
+
+/* TITLE */
+
+#login-form h2 {
+  text-align: center;
+
+  margin-bottom: 40px;
+
+  color: #111111;
+
+  font-size: 32px;
+  letter-spacing: 3px;
+}
+
+/* INPUT */
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+
+  gap: 7px;
+
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  color: #333333;
+
+  font-size: 15px;
+}
+
+.input-group input {
+  width: 100%;
+  height: 44px;
+
+  padding: 0 12px;
+
+  background-color: #eef2f6;
+
+  border: 1px solid #d1d9e0;
+  border-radius: 4px;
+
+  color: #111111;
+
+  font-size: 14px;
+}
+
+.input-group input:focus {
+  outline: none;
+
+  background-color: #ffffff;
+
+  border-color: #0057a8;
+}
+
+/* FORGOT PASSWORD */
+
+.forgot {
+  text-align: left;
+
+  margin: 2px 0 20px;
+}
+
+.forgot a {
+  color: #0057a8;
+
+  font-size: 15px;
+
+  text-decoration: none;
+}
+
+.forgot a:hover {
+  color: #0077d9;
+
+  text-decoration: underline;
+}
+
+/* BUTTON */
+
+.login-btn {
+  width: 100%;
+  height: 46px;
+
+  margin-top: 5px;
+
+  background-color: #17324d;
+  color: #ffffff;
+
+  border: none;
+  border-radius: 5px;
+
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background-color: #0057a8;
+}
+
+/* SIGN UP */
+
+.nav {
+  margin-top: 24px;
+
+  text-align: center;
+
+  color: #555555;
+
+  font-size: 15px;
+}
+
+.nav a {
+  color: #0057a8;
+
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 1px;
+
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: #0077d9;
+
+  text-decoration: underline;
+}
+
+/* GUEST */
+.guest-button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  background: transparent;
+  border: 1px solid #7dbcff;
+  color: #7dbcff;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.guest-button:hover {
+  background: #7dbcff;
+  color: #05070a;
+}
+
+/* LOGO */
+
+#logo {
+  width: 50%;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  background-color: black;
+}
+
+/* LOGO TEXT */
+
+#logo h1 {
+  margin: 70px 0px 40px 0px;
+  color: white;
+  font-size: 70px;
+}
+
+#logo h1 span {
+  color: #0057a8;
+}
+
+/* IMAGE */
+
+#logo img {
+  width: 100%;
+  height: 500px;
+
+  object-fit: cover;
+}
+
+/* Thông báo lỗi */
+.error-message {
+    color: red;
+    font-size: 13px;
+    margin-top: 6px;
+    margin-bottom: 0;
+}
+
+/* RESPONSIVE - LAPTOP / PC NHỎ */
+
+@media (max-width: 1200px) {
+  #login-form {
+    padding: 50px 8%;
+  }
+
+  #logo h1 {
+    font-size: 60px;
+  }
+
+  #logo img {
+    height: 450px;
+  }
+}
+
+/* RESPONSIVE - LAPTOP NHỎ */
+
+@media (max-width: 900px) {
+  #login-form {
+    padding: 45px 7%;
+  }
+
+  #login-form h2 {
+    font-size: 30px;
+  }
+
+  #logo h1 {
+    font-size: 52px;
+    margin: 60px 0 35px;
+  }
+
+  #logo img {
+    height: 400px;
+  }
+}
+
+/* RESPONSIVE - TABLET / ĐIỆN THOẠI */
+
+@media (max-width: 600px) {
+  #main {
+    flex-direction: column;
+  }
+
+  #login-form {
+    width: 100%;
+    min-height: 100vh;
+    padding: 50px 30px;
+  }
+
+  #logo {
+    display: none;
+  }
+
+  #login-form h2 {
+    font-size: 28px;
+    margin-bottom: 35px;
+  }
+
+  .input-group {
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+
+  .input-group label {
+    font-size: 14px;
+  }
+
+  .input-group input {
+    height: 44px;
+    font-size: 14px;
+  }
+
+  .forgot {
+    margin: 2px 0 18px;
+  }
+
+  .forgot a {
+    font-size: 14px;
+  }
+
+  .login-btn {
+    height: 45px;
+  }
+
+  .nav {
+    margin-top: 20px;
+    font-size: 14px;
+  }
+
+  .nav a {
+    font-size: 14px;
+  }
+}

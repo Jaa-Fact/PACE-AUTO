@@ -1,0 +1,959 @@
+* {
+  margin: 0;
+  box-sizing: border-box; /* Kích thước gồm cả padding và border. */
+  transition: 0.2s; /* Thời gian chuyển đổi là 0.2 giây. */
+  text-decoration: none;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.container {
+  width: 90%;
+  max-width: 1280px;
+  margin: auto; /* Căn giữa theo chiều ngang. */
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background-color: #1c2733;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #7dbcff;
+}
+
+/* HEADER */
+
+.header-top {
+  height: 55px;
+  background-color: rgb(37, 50, 65);
+  border-bottom: 1px solid #1c2733;
+}
+
+.header-top .container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.header-info {
+  display: flex;
+  align-items: center;
+  margin-right: 25px;
+}
+
+.header-info p {
+  padding: 0 20px;
+  color: #6f7b87;
+  font-size: 12px;
+  letter-spacing: 1px;
+  border-right: 1px solid #858585;
+}
+
+/* LOGIN */
+
+.login {
+  height: 48px;
+  min-width: 100px;
+  padding: 0 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(37, 50, 65);
+  border-left: 1px solid #1c2733;
+  color: #7dbcff;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.login:hover {
+  background-color: #7dbcff;
+  color: rgb(37, 50, 65);
+}
+
+/* GUEST */
+
+#account-link.logged-in {
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: transparent;
+}
+
+#account-link.logged-in:hover {
+  background-color: transparent;
+}
+
+#account-link.logged-in .header-avatar {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  min-height: 40px;
+  display: block;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* MAIN HEADER */
+
+#header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgb(37, 50, 65);
+}
+
+.header-main {
+  height: 82px;
+  background-color: white;
+  border-bottom: 1px solid #b8c2cc;
+}
+
+.header-main .container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: rgb(37, 50, 65);
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+.logo img {
+  width: 65px;
+  height: 65px;
+  display: block;
+  object-fit: contain;
+}
+
+.logo-text {
+  color: rgb(37, 50, 65);
+}
+
+.logo-text span {
+  color: #0057a8;
+}
+
+/* NAVIGATION */
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 15px 14px;
+  color: rgb(37, 50, 65);
+  font-size: 14px;
+  letter-spacing: 1.5px;
+}
+
+.arrow {
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  margin-top: -4px;
+  transition: 0.2s;
+}
+
+/* DROPDOWN */
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 190px;
+  padding: 8px 0;
+  background-color: white;
+  border: 1px solid #b8c2cc;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: 0.2s;
+  z-index: 1001;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 12px 18px;
+  color: rgb(37, 50, 65);
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+/* ACTIVE */
+
+.nav-link.active {
+  color: #0057a8;
+}
+
+.nav-bar:hover .nav-link.active {
+  color: rgb(37, 50, 65);
+}
+
+/* HOVER */
+
+.nav-link:hover,
+.dropdown-menu a:hover {
+  color: #0057a8;
+}
+
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.nav-dropdown:hover .arrow,
+.nav-dropdown:focus-within .arrow {
+  transform: rotate(225deg);
+  margin-top: 4px;
+}
+
+/* MAIN */
+
+#main {
+  padding: 40px 0 60px;
+  background-color: white;
+}
+
+/* PAGE HEADING */
+
+.page-heading {
+  display: flex; /* Sắp xếp tiêu đề theo chiều ngang. */
+  align-items: center; /* Căn giữa theo chiều dọc. */
+  gap: 20px;
+  margin-bottom: 30px; /* Tạo khoảng cách với nội dung bên dưới. */
+}
+
+.page-heading .left-spacer,
+.page-heading .right-spacer {
+  height: 1px;
+  background-color: #1c2733;
+}
+
+.page-heading .left-spacer {
+  width: 40px;
+}
+
+.page-heading .right-spacer {
+  flex: 1;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb {
+  display: flex; /* Sắp xếp breadcrumb theo chiều ngang. */
+  align-items: center; /* Căn giữa breadcrumb theo chiều dọc. */
+  gap: 10px; /* Tạo khoảng cách giữa các thành phần. */
+  white-space: nowrap; /* Không cho breadcrumb xuống dòng. */
+}
+
+.breadcrumb a,
+.breadcrumb .current {
+  color: rgb(37, 50, 65);
+  font-size: 18px; /* Kích thước chữ breadcrumb. */
+  letter-spacing: 2px; /* Tạo khoảng cách giữa các ký tự. */
+}
+
+.breadcrumb a:hover {
+  color: #0057a8; /* Đổi màu khi rê chuột vào liên kết. */
+}
+
+/* BREADCRUMB SEPARATOR */
+
+.breadcrumb > span:not(.current) {
+  color: #6f7b87; /* Giữ màu cố định cho dấu phân cách. */
+  font-size: 15px; /* Làm dấu phân cách nhỏ hơn chữ. */
+}
+
+/* CURRENT PAGE */
+
+.breadcrumb .current {
+  color: #0057a8; /* Đổi màu cho trang hiện tại. */
+}
+
+.breadcrumb a:hover ~ .current {
+  color: rgb(37, 50, 65); /* Tắt màu active khi rê chuột vào trang khác. */
+}
+
+/* FEATURED NEWS */
+
+.featured-news {
+  margin-bottom: 50px;
+}
+
+.featured-card {
+  min-height: 390px;
+  display: flex; /* Chia card thành phần ảnh và phần nội dung. */
+  background-color: rgb(37, 50, 65);
+  border: 1px solid #1c2733;
+  border-radius: 3px;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.featured-card:hover {
+  border-color: #7dbcff;
+}
+
+.featured-image {
+  width: 60%;
+  height: 390px;
+  overflow: hidden;
+}
+
+.featured-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Phủ kín phần ảnh và giữ tỉ lệ. */
+  object-position: center;
+  display: block;
+}
+
+.featured-card:hover .featured-image img {
+  transform: scale(1.03); /* Phóng to ảnh nhẹ khi rê chuột. */
+}
+
+.featured-content {
+  width: 40%;
+  padding: 45px 4%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.news-category {
+  color: #0057a8;
+  font-size: 10px;
+  letter-spacing: 1.8px;
+}
+
+.featured-content h2 {
+  margin: 12px 0 15px;
+  color: #ffffff;
+  font-size: clamp(24px, 2vw, 32px);
+  letter-spacing: 2px;
+  line-height: 1.2;
+}
+
+.featured-card:hover .featured-content h2 {
+  color: #7dbcff;
+}
+
+.featured-description {
+  color: #6f7b87;
+  font-size: clamp(11px, 1vw, 14px);
+  line-height: 1.7;
+}
+
+.read-more {
+  margin-top: 30px;
+  color: #aab7c4;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.featured-card:hover .read-more {
+  color: #7dbcff;
+}
+
+/* SECTION HEADING */
+
+.section-heading {
+  display: flex; /* Sắp xếp tiêu đề theo chiều ngang. */
+  align-items: center; /* Căn giữa theo chiều dọc. */
+  gap: 20px;
+  color: rgb(37, 50, 65);
+}
+
+.section-heading h2 {
+  color: rgb(37, 50, 65);
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+.section-heading .left-spacer,
+.section-heading .right-spacer {
+  height: 1px;
+  background-color: #1c2733;
+}
+
+.section-heading .left-spacer {
+  width: 40px;
+}
+
+.section-heading .right-spacer {
+  flex: 1;
+}
+
+/* NEWS GRID */
+
+.news-grid {
+  display: grid; /* Sắp xếp card theo dạng lưới. */
+  grid-template-columns: repeat(2, 1fr); /* Chia thành 2 cột. */
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.news-card {
+  min-width: 0;
+  background-color: rgb(37, 50, 65);
+  border: 1px solid #1c2733;
+  border-radius: 3px;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.news-card:hover {
+  border-color: #7dbcff;
+}
+
+.news-image {
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+}
+
+.news-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Giữ ảnh phủ kín khung. */
+  display: block;
+}
+
+.news-card:hover .news-image img {
+  transform: scale(1.03); /* Phóng to ảnh nhẹ khi rê chuột. */
+}
+
+.news-card-content {
+  padding: 20px;
+}
+
+.news-card-content h3 {
+  margin: 9px 0;
+  color: #ffffff;
+  font-size: 15px;
+  letter-spacing: 1px;
+  line-height: 1.4;
+}
+
+.news-card:hover h3 {
+  color: #7dbcff;
+}
+
+.news-card-content > p:not(.news-category) {
+  color: #6f7b87;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.news-link {
+  display: block;
+  margin-top: 18px;
+  color: #aab7c4;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.news-card:hover .news-link {
+  color: #7dbcff;
+}
+
+/* FOOTER */
+
+#footer {
+  background-color: rgb(37, 50, 65);
+  padding: 35px 0 15px;
+  border-top: 1px solid #1c2733;
+}
+
+.footer-top {
+  display: flex; /* Sắp xếp các nhóm theo chiều ngang. */
+  justify-content: space-between; /* Chia khoảng cách giữa các nhóm. */
+  align-items: flex-start; /* Căn các cột theo cùng một điểm bắt đầu. */
+}
+
+.footer-brand {
+  width: 35%;
+}
+
+.footer-brand h2 {
+  color: #ffffff;
+  font-size: 28px;
+  letter-spacing: 4px;
+}
+
+.footer-brand h2 span {
+  color: #7dbcff;
+}
+
+.footer-brand p {
+  margin-top: 15px;
+  color: #6f7b87;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-column {
+  width: 18%;
+  display: flex; /* Sắp xếp các phần tử theo chiều dọc. */
+  flex-direction: column; /* Xếp các phần tử từ trên xuống dưới. */
+  gap: 12px; /* Tạo khoảng cách đều giữa các dòng. */
+}
+
+.footer-column h3 {
+  margin-bottom: 7px;
+  color: #ffffff;
+  font-size: 14px;
+  letter-spacing: 2px;
+  line-height: 18px;
+}
+
+.footer-column a,
+.footer-column p {
+  color: #6f7b87;
+  font-size: 12px;
+  letter-spacing: 1px;
+  line-height: 18px; /* Giữ chiều cao các dòng đồng đều. */
+  white-space: nowrap; /* Không cho email và địa chỉ xuống dòng. */
+}
+
+.footer-column a:hover {
+  color: #7dbcff;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  padding-top: 12px;
+  border-top: 1px solid #1c2733;
+  color: #6f7b87;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+/* RESPONSIVE - PC NHỎ / LAPTOP */
+
+@media (max-width: 1200px) {
+  .container {
+    width: 92%;
+  }
+
+  /* HEADER */
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .logo img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .nav-bar {
+    gap: 0;
+  }
+
+  .nav-link {
+    padding: 15px 10px;
+    font-size: 12px;
+  }
+
+  .dropdown-menu {
+    min-width: 170px;
+  }
+
+  .dropdown-menu a {
+    padding: 12px 15px;
+    font-size: 11px;
+  }
+
+  /* FEATURED NEWS */
+
+  .featured-card {
+    min-height: 360px;
+  }
+
+  .featured-image {
+    height: 360px;
+  }
+
+  .featured-content {
+    padding: 35px 3%;
+  }
+
+  .featured-content h2 {
+    font-size: 25px;
+  }
+
+  /* NEWS */
+
+  .news-image {
+    height: 180px;
+  }
+
+  .news-card-content {
+    padding: 18px;
+  }
+
+  /* FOOTER */
+
+  .footer-column a,
+  .footer-column p {
+    font-size: 11px;
+  }
+}
+
+/* RESPONSIVE - LAPTOP NHỎ */
+
+@media (max-width: 900px) {
+  /* HEADER TOP */
+
+  .header-info {
+    margin-right: 10px;
+  }
+
+  .header-info p {
+    padding: 0 10px;
+    font-size: 10px;
+  }
+
+  .login {
+    padding: 0 15px;
+  }
+
+  /* HEADER */
+
+  .header-main {
+    height: 75px;
+  }
+
+  .logo {
+    gap: 8px;
+    font-size: 21px;
+    letter-spacing: 3px;
+  }
+
+  .logo img {
+    width: 58px;
+    height: 58px;
+  }
+
+  .nav-bar {
+    gap: 0;
+  }
+
+  .nav-link {
+    padding: 12px 7px;
+    font-size: 10px;
+    letter-spacing: 0.8px;
+    gap: 5px;
+  }
+
+  .arrow {
+    width: 6px;
+    height: 6px;
+  }
+
+  .dropdown-menu {
+    min-width: 145px;
+  }
+
+  .dropdown-menu a {
+    padding: 11px 12px;
+    font-size: 10px;
+  }
+
+  /* MAIN */
+
+  #main {
+    padding: 35px 0 50px;
+  }
+
+  /* PAGE HEADING */
+
+  .page-heading {
+    margin-bottom: 25px;
+  }
+
+  .breadcrumb a,
+  .breadcrumb .current {
+    font-size: 16px;
+  }
+
+  /* FEATURED NEWS */
+
+  .featured-card {
+    min-height: 0;
+    display: block;
+  }
+
+  .featured-image {
+    width: 100%;
+    height: 350px;
+  }
+
+  .featured-content {
+    width: 100%;
+    min-height: 270px;
+    padding: 35px;
+  }
+
+  .featured-content h2 {
+    font-size: 27px;
+  }
+
+  .featured-description {
+    font-size: 13px;
+  }
+
+  /* NEWS GRID */
+
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .news-image {
+    height: 170px;
+  }
+
+  .news-card-content {
+    padding: 16px;
+  }
+
+  .news-card-content h3 {
+    font-size: 13px;
+  }
+
+  .news-card-content > p:not(.news-category) {
+    font-size: 10px;
+  }
+
+  /* FOOTER */
+
+  .footer-top {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .footer-brand {
+    width: 100%;
+  }
+
+  .footer-column {
+    width: 22%;
+  }
+}
+
+/* RESPONSIVE - TABLET / ĐIỆN THOẠI */
+
+@media (max-width: 600px) {
+  /* HEADER TOP */
+
+  .header-top {
+    display: none;
+  }
+
+  /* HEADER */
+
+  .header-main {
+    height: 70px;
+  }
+
+  .logo {
+    font-size: 18px;
+    letter-spacing: 2px;
+  }
+
+  .logo img {
+    width: 52px;
+    height: 52px;
+  }
+
+  .nav-bar {
+    gap: 0;
+  }
+
+  .nav-link {
+    padding: 10px 4px;
+    font-size: 8px;
+    letter-spacing: 0.5px;
+    gap: 4px;
+  }
+
+  .arrow {
+    width: 5px;
+    height: 5px;
+  }
+
+  .dropdown-menu {
+    min-width: 120px;
+  }
+
+  .dropdown-menu a {
+    padding: 10px;
+    font-size: 9px;
+  }
+
+  /* MAIN */
+
+  #main {
+    padding: 30px 0 45px;
+  }
+
+  .container {
+    width: 92%;
+  }
+
+  /* PAGE HEADING */
+
+  .page-heading {
+    gap: 12px;
+    margin-bottom: 22px;
+  }
+
+  .page-heading .left-spacer {
+    width: 20px;
+  }
+
+  .breadcrumb {
+    gap: 7px;
+  }
+
+  .breadcrumb a,
+  .breadcrumb .current {
+    font-size: 14px;
+    letter-spacing: 1.5px;
+  }
+
+  .breadcrumb > span:not(.current) {
+    font-size: 12px;
+  }
+
+  /* FEATURED NEWS */
+
+  .featured-news {
+    margin-bottom: 40px;
+  }
+
+  .featured-image {
+    height: 250px;
+  }
+
+  .featured-content {
+    min-height: 250px;
+    padding: 25px;
+  }
+
+  .featured-content h2 {
+    font-size: 22px;
+  }
+
+  .featured-description {
+    font-size: 12px;
+  }
+
+  .read-more {
+    margin-top: 22px;
+  }
+
+  /* SECTION HEADING */
+
+  .section-heading {
+    gap: 12px;
+  }
+
+  .section-heading .left-spacer {
+    width: 20px;
+  }
+
+  .section-heading h2 {
+    font-size: 17px;
+  }
+
+  /* NEWS GRID */
+
+  .news-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-top: 22px;
+  }
+
+  .news-image {
+    height: 210px;
+  }
+
+  .news-card-content {
+    padding: 18px;
+  }
+
+  .news-card-content h3 {
+    font-size: 14px;
+  }
+
+  .news-card-content > p:not(.news-category) {
+    font-size: 10px;
+  }
+
+  /* FOOTER */
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 20px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  .footer-column {
+    width: 100%;
+  }
+
+  .footer-column a,
+  .footer-column p {
+    white-space: normal;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
